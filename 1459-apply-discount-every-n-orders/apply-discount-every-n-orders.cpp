@@ -13,6 +13,8 @@ vector<int> price;
     }
     
     double getBill(vector<int> product, vector<int> amount) {
+        ios::sync_with_stdio(false);
+        cin.tie(0), cout.tie(0);
         ++count;
         double t = 0;
         for(int i = 0; i < product.size(); ++i) {
