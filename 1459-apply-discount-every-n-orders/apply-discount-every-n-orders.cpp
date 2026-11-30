@@ -6,7 +6,7 @@ vector<int> price;
         this->n = n;
         this->discount = discount;
         count = 0;
-        price.resize(222);
+        price.resize(201);
         for(int i = 0; i < products.size(); ++i) {
             price[products[i]] = prices[i];
         }
