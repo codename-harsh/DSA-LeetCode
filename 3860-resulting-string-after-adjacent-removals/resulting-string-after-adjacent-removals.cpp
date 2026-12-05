@@ -25,5 +25,7 @@ public:
         }
         return ans;
         //ans it worked lol !!
+        ios::sync_with_stdio(false);
+        cin.tie(nullptr), cout.tie(0);
     }
 };
