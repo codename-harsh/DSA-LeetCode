@@ -1,6 +1,8 @@
 class Solution {
 public:
     int minimumBuckets(string hamsters) {
+        ios::sync_with_stdio(false);
+        cin.tie(nullptr), cout.tie(nullptr);
         int n = hamsters.size(), i = 0, ans = 0;
         while (i < n) {
             if (hamsters[i] == 'H') {
