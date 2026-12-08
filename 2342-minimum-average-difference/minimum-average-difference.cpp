@@ -2,6 +2,8 @@ class Solution {
 public:
 typedef long long ll;
     int minimumAverageDifference(vector<int>& nums) {
+        ios::sync_with_stdio(false);
+        cin.tie(nullptr), cout.tie(nullptr);
         int n = nums.size(), madidx = 0;
         vector<ll> fsum(n, nums[0]), rsum(n, nums[n - 1]);
         ll mad = INT_MAX;
