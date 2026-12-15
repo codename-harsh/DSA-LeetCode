@@ -1,6 +1,7 @@
 class Solution {
 public:
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
+        ios::sync_with_stdio(false), cin.tie(0), cout.tie(0);
         int rows = land.size(), cols = land[0].size();
         vector<vector<int>> ans;
         for(int r = 0; r < rows; r++) {
