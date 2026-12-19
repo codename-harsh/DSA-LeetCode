@@ -8,6 +8,6 @@ public:
             if(st.size() > s.size()) return false;
             if(st == s) return true;
         }
-        return false;
+        return false; //and it worked lol 
     }
 };
