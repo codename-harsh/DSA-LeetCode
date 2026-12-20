@@ -1,5 +1,5 @@
 class Solution {
-public://alredy solved this question on Nov 08
+public://alredy solved this question on Nov 08 -_-
     long long subArrayRanges(vector<int>& nums) {
         int n = nums.size();
         long long res = 0;
