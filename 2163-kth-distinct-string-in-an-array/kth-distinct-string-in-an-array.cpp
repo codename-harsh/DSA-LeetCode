@@ -1,5 +1,5 @@
 class Solution {
-public:
+public://ducking brute force :)
     string kthDistinct(vector<string>& arr, int k) {
         int n = arr.size();
         vector<int> f(n, 0);
