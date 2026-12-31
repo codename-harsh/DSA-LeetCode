@@ -11,9 +11,8 @@ public:
             c += (x - 1), flag = true;
         else c += x;
        }
-       if(flag) c += 1;
+       if(flag) c++;
        return c;
        //heck yeah it got submitted !!
-       
     }
 };
