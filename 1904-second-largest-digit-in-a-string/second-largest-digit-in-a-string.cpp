@@ -1,7 +1,7 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector<int> faah;
+        vector<int> faah; cin.tie(0), cout.tie(0);
         for(auto&x: s) 
             if(isdigit(x))
                 faah.push_back(x - '0');
